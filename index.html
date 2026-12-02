@@ -41,8 +41,11 @@
 
   /* header */
   header{position:sticky;top:0;z-index:40;backdrop-filter:blur(14px);background:rgba(14,14,22,.72);border-bottom:1px solid var(--sand-faint)}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
-  .logo img{height:38px;width:auto;display:block}
+  header .wrap{display:flex;align-items:center;justify-content:center;height:96px}
+  .logo{display:block;transition:transform .5s var(--ease),opacity .4s}
+  .logo:hover{transform:scale(1.05)}
+  .logo img{height:58px;width:auto;display:block}
+  @media (max-width:820px){header .wrap{height:80px}.logo img{height:46px}}
   nav{display:flex;gap:28px;font-size:15px;font-weight:400}
   nav a{color:var(--sand-dim);transition:color .3s}
   nav a:hover{color:var(--sand)}
@@ -175,11 +178,7 @@
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Efraty Studio"><img src="media/efraty_studio_logo_white.png" alt="Efraty Studio"></a>
-    <nav>
-      <a href="#feature">עבודות</a>
-      <a class="btn" href="#contact">דברו איתי</a>
-    </nav>
+    <a class="logo" href="https://www.efraty-studio.com/" target="_blank" rel="noopener" aria-label="Efraty Studio · לתיק העבודות המלא"><img src="media/efraty_studio_logo_white.png" alt="Efraty Studio"></a>
   </div>
 </header>
 
